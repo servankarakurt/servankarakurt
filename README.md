@@ -30,7 +30,7 @@ Yapay zeka, görüntü işleme ve bilgisayar ağları üzerine yoğunlaşmış b
 - **📅 Görev Takip Uygulaması:** Ekipler arası iş birliğini artıran, görev atama ve süreç izleme odaklı yazılım çözümü.
 - **🍽️ Lokanta Otomasyon Sistemi:** Masa yönetimi, sipariş takibi ve stok kontrolü sağlayan kapsamlı otomasyon sistemi.
 - **🧠 Psikoloji AI:** Doğal dil işleme (NLP) kullanarak kriz tespiti yapan destek sistemi.
-
+- **🐢 Çevre Kirliliğini azaltmak amacı ile mobil application.
 ---
 
 ### 📫 Bana Ulaşın
